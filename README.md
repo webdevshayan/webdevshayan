@@ -9,4 +9,4 @@
 - [school-attendance-system](https://github.com/webdevshayan/school-attendance-system) — offline-first school attendance
 - [agent-droid](https://github.com/webdevshayan/agent-droid) — agent tooling in Go
 
-**Open to** junior & remote roles · [LinkedIn](https://www.linkedin.com/in/shayanalibuilds) · [Email](mailto:webdevshayan@gmail.com)
+**Open to** senior & remote roles · [LinkedIn](https://www.linkedin.com/in/shayanalibuilds) · [Email](mailto:webdevshayan@gmail.com)
