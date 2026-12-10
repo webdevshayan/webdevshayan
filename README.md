@@ -10,6 +10,8 @@
 - **[gork](https://github.com/webdevshayan/gork)**: free, open-source personal AI OS for Android: your keys, your data, your 24/7 daemon on your own hardware
 - **[school-attendance-system](https://github.com/webdevshayan/school-attendance-system)**: offline-first face-recognition attendance (Flutter + on-device TFLite, Go API on Vercel, Turso, live parent feed)
 - **[entityflow](https://github.com/webdevshayan/entityflow)**: AI-powered CRM with entity resolution at its core, plus an agentic layer that auto-creates follow-up tasks: [live](https://entityflow-by-shayan.vercel.app/)
+- **[agentic-restaurant-os](https://github.com/webdevshayan/agentic-restaurant-os)**: restaurant operating system: reservations, KOT order flow, and agent automation with a concurrency-safe core
+- **[agentic-commerce-os](https://github.com/webdevshayan/agentic-commerce-os)**: commerce backend + storefront: token-gated admin dashboards, agent dispatcher, collision-safe checkout
 
 ### Agent infrastructure
 
