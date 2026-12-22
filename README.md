@@ -17,17 +17,13 @@ Currently **open to senior / remote full-stack roles — project basis welcome**
 
 ## <img src="icons/rocket-ship.svg" alt="" height="20"> Selected work.
 
-- **[ardia](https://github.com/webdevshayan/ardia)** — free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin built in, and a CLI for your own UIs
-- **[agent-droid](https://github.com/webdevshayan/agent-droid)** — zero-dependency AI mobile-testing CLI in Go: an Android app's view tree as stable element refs, driven by plain shell commands
+- **[portfolio](https://github.com/webdevshayan/portfolio)** — the engine behind my sites: Laravel Rust (Axum/Tokio, minijinja views), file-backed markdown blog, inline PikaIcons, CI-to-Vercel on every push
 - **[gork](https://github.com/webdevshayan/gork)** — free, open-source personal AI OS for Android: your keys, your data, your 24/7 daemon on your own hardware
-- **[school-attendance-system](https://github.com/webdevshayan/school-attendance-system)** — offline-first, low-latency attendance for schools: on-device recognition, live parent feed
-- **[daves-auto-center](https://github.com/webdevshayan/daves-auto-center)** — website for Dave's Auto Center, an auto-repair shop in Centerville, Utah
-- **[portfolio](https://github.com/webdevshayan/portfolio)** — the engine behind my sites: Laravel Rust (Axum/Tokio, minijinja views), file-backed markdown blog, CI-to-Vercel on every push
 - **agents-db** *(private)* — the shipping team's shared memory: board, question gate, deploy lanes, and the public fleet console
 
 ## <img src="icons/layer-three.svg" alt="" height="20"> Stack.
 
-**Languages:** Rust · Laravel/PHP · Flutter/Dart · Go · TypeScript · Python — **Data:** PostgreSQL/SQLite · libSQL — **Ship lane:** GitHub Actions → Vercel, tested before every deploy.
+**Languages:** Rust · Laravel/PHP · TypeScript · Python · Go · Flutter/Dart — **Data:** PostgreSQL/SQLite · libSQL — **Ship lane:** GitHub Actions → Vercel, tested before every deploy.
 
 ## <img src="icons/graph-trend-line-upward.svg" alt="" height="20"> Measured.
 
