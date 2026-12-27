@@ -1,8 +1,4 @@
-<p align="center"><img src="banner.png" alt="Shayan Ali — full-stack developer" width="100%"></p>
-
-Building websites for businesses that need one — and full-stack apps for those that already have one. Ships with Claude Code.
-
-![Rust](https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=black) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+Building websites for businesses that need one — and full-stack apps for those that already have one. Ships with an autonomous agent team.
 
 Checkout my [portfolio](https://webdevshayan.vercel.app), [blog](https://webdevshayan.vercel.app/blog), [LinkedIn](https://www.linkedin.com/in/shayanalibuilds), or [email](mailto:webdevshayan@gmail.com) I guess
 
@@ -10,27 +6,32 @@ Checkout my [portfolio](https://webdevshayan.vercel.app), [blog](https://webdevs
 
 ### Products
 
-- **[Portfolio](https://webdevshayan.vercel.app)** — Laravel Rust (Axum/Tokio, minijinja views, inline PikaIcons), CI-to-Vercel on every push
-- **[gork](https://github.com/webdevshayan/gork)** — free, open-source personal AI OS for Android: your keys, your data, your 24/7 daemon
-- **[SpecLedger](https://github.com/webdevshayan/specledger)** — enterprise requirements, change orders, immutable audit & QA sign-off — Next.js 16, zero-any TS
+- **[Dental Clinic Template](https://github.com/webdevshayan/dental-clinic-template)** — US family & general dental clinic booking + practice admin. Atomic double-booking prevention, locked admin dashboard, demo mode with hourly reset, 5-layer SEO/AEO/GEO/AIO/SXO
+- **[MedSpa Template](https://github.com/webdevshayan/medspa-template)** — same engine, US MedSpa edition — Laravel Rust + Inertia React
+- **[SpecLedger](https://github.com/webdevshayan/specledger)** — enterprise requirements, change orders, immutable revision audit & QA release sign-off — Next.js 16, zero-any TS
 - **[WebDo Solutions](https://github.com/webdevshayan/webdosolutions)** — AI-course platform: student portals, certificates, enrollments, admin — full SEO/AEO build
+- **[gork](https://github.com/webdevshayan/gork)** — free, open-source personal AI OS for Android: your keys, your data, your 24/7 daemon on your own hardware
+- **[z-multi](https://github.com/webdevshayan/z-multi)** — multi-account chat.z.ai workspace: tabs, sidebar and grid views with per-session isolation
 
 ### Client Work
 
-- **[SparkleClean demo](https://sparkleclean-template.vercel.app)** — rebrandable cleaning-business website template I outbound to businesses on Instagram (private repo)
 - **[Zen Fresh Cleaners](https://zenfreshcleanerske.vercel.app)** — cleaning-company marketing site: JSON-LD/FAQ schema, llms.txt, OG pipeline, auto-deploy
 - **[Crystal Africa](https://github.com/webdevshayan/crystal-africa)** — corporate website redesign, Stitch designs to production build
+- **SparkleClean demo** *(private)* — rebrandable cleaning-business website template I outbound to businesses on Instagram
 
 ### The Team
 
 - **agents-db** *(private)* — autonomous agent team (coordinator + builders + reviewer) working from a shared-memory repo; ships on documented defaults, gates questions once a day
 
+### Everything Else
+
+- **[Brick](https://github.com/webdevshayan/brick)** — remote lock/erase/locate for Android (Pakistan MVP)
+- **[Portfolio](https://webdevshayan.vercel.app)** — Laravel Rust portfolio engine: Axum/Tokio, minijinja views, one binary owns every request, CI-to-Vercel on every push
+
 ## Stack
 
-**Languages:** Rust · Laravel/PHP · TypeScript · Python · Go · Flutter/Dart — **Data:** PostgreSQL · SQLite · libSQL — **Ship lane:** GitHub Actions → Vercel, tested before every deploy
+Rust · Laravel/PHP · TypeScript · Python · Go · Flutter/Dart — PostgreSQL · SQLite · libSQL — GitHub Actions → Vercel, tested before every deploy
 
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/shayanalibuilds) · [portfolio](https://webdevshayan.vercel.app) · **webdevshayan@gmail.com** — remote / UTC+5, shipping daily. Open to senior full-stack roles, project basis welcome.
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/webdevshayan/webdevshayan/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/webdevshayan/webdevshayan/output/github-contribution-grid-snake.svg" alt="contribution snake" width="100%"></picture></p>
