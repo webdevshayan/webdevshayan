@@ -19,10 +19,6 @@ Checkout my [portfolio](https://webdevshayan.vercel.app), [blog](https://webdevs
 - **[Crystal Africa](https://github.com/webdevshayan/crystal-africa)** — corporate website redesign, Stitch designs to production build
 - **SparkleClean demo** *(private)* — rebrandable cleaning-business website template I outbound to businesses on Instagram
 
-### The Team
-
-- **agents-db** *(private)* — autonomous agent team (coordinator + builders + reviewer) working from a shared-memory repo; ships on documented defaults, gates questions once a day
-
 ### Everything Else
 
 - **[Brick](https://github.com/webdevshayan/brick)** — remote lock/erase/locate for Android (Pakistan MVP)
