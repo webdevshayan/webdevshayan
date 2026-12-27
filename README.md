@@ -1,38 +1,27 @@
-<p align="center"><img src="banner.png" alt="Shayan Ali — full-stack developer, Claude &amp; Claude Code specialist" width="100%"></p>
+Building websites for businesses that need one — and full-stack apps for those that already have one. Ships with Claude Code.
 
-<p align="center">
-  <img src="icons/rocket-ship.svg" alt="" height="22">&nbsp;
-  <img src="icons/code.svg" alt="" height="22">&nbsp;
-  <img src="icons/bot.svg" alt="" height="22">&nbsp;
-  <img src="icons/layer-three.svg" alt="" height="22">&nbsp;
-  <img src="icons/shield-check.svg" alt="" height="22">&nbsp;
-  <img src="icons/globe.svg" alt="" height="22">
-</p>
+Checkout my [portfolio](https://webdevshayan.vercel.app), [blog](https://webdevshayan.vercel.app/blog), [LinkedIn](https://www.linkedin.com/in/shayanalibuilds), or [email](mailto:webdevshayan@gmail.com) I guess
 
-I ship web applications and AI-powered products — frontend, backend, databases, APIs — built with Claude and Claude Code. My portfolio runs on **Laravel Rust** (Rust on Tokio, minijinja views, inline PikaIcons) and deploys to Vercel on every push. An **autonomous agent team** (coordinator + builders + reviewer) works from a shared-memory repo — the team ships without waiting for approval; questions gate daily at 19:40 PKT and everything else ships on documented defaults.
+## Current Projects
 
-Currently **open to senior / remote full-stack roles — project basis welcome**.
+### Products
 
-[portfolio](https://github.com/webdevshayan/portfolio) · [email](mailto:webdevshayan@gmail.com) · [linkedin](https://www.linkedin.com/in/shayanalibuilds)
+- **[Portfolio](https://webdevshayan.vercel.app)** — Laravel Rust (Axum/Tokio, minijinja views, inline PikaIcons), CI-to-Vercel on every push
+- **[gork](https://github.com/webdevshayan/gork)** — free, open-source personal AI OS for Android: your keys, your data, your 24/7 daemon
+- **[WebDo Solutions](https://github.com/webdevshayan/webdosolutions)** — AI-course platform: student portals, certificates, enrollments, admin — full SEO/AEO build
 
-## <img src="icons/rocket-ship.svg" alt="" height="20"> Selected work.
+### Client Work
 
-- **[portfolio](https://github.com/webdevshayan/portfolio)** — the engine behind my sites: Laravel Rust (Axum/Tokio, minijinja views), file-backed markdown blog, inline PikaIcons, CI-to-Vercel on every push
-- **[gork](https://github.com/webdevshayan/gork)** — free, open-source personal AI OS for Android: your keys, your data, your 24/7 daemon on your own hardware
-- **agents-db** *(private)* — the shipping team's shared memory: board, question gate, deploy lanes, and the public fleet console
+- **[SparkleClean demo](https://sparkleclean-template.vercel.app)** — rebrandable cleaning-business website template I outbound to businesses on Instagram ([repo private](https://github.com/webdevshayan/sparkleclean-template))
 
-## <img src="icons/layer-three.svg" alt="" height="20"> Stack.
+### The Team
 
-**Languages:** Rust · Laravel/PHP · TypeScript · Python · Go · Flutter/Dart — **Data:** PostgreSQL/SQLite · libSQL — **Ship lane:** GitHub Actions → Vercel, tested before every deploy.
+- **agents-db** *(private)* — autonomous agent team (coordinator + builders + reviewer) working from a shared-memory repo; ships on documented defaults, gates questions once a day
 
-## <img src="icons/graph-trend-line-upward.svg" alt="" height="20"> Measured.
+## Stack
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=webdevshayan&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=dark" alt="live GitHub stats for webdevshayan" width="60%"></p>
+**Languages:** Rust · Laravel/PHP · TypeScript · Python · Go · Flutter/Dart — **Data:** PostgreSQL · SQLite · libSQL — **Ship lane:** GitHub Actions → Vercel, tested before every deploy
 
-Real bugs, real fixes, real numbers on the blog: **[read them here](https://webdevshayan.vercel.app/blog)**.
+## Contact
 
-## <img src="icons/envelope.svg" alt="" height="20"> Contact.
-
-[LinkedIn](https://www.linkedin.com/in/shayanalibuilds) · **webdevshayan@gmail.com** · [portfolio](https://github.com/webdevshayan/portfolio) — remote / UTC+5, shipping daily.
-
-© 2026 Shayan Ali — all rights measured. Icons: [PikaIcons](https://icon.pikaicons.com/?category=free) (MIT).
+[LinkedIn](https://www.linkedin.com/in/shayanalibuilds) · [portfolio](https://webdevshayan.vercel.app) · **webdevshayan@gmail.com** — remote / UTC+5, shipping daily. Open to senior full-stack roles, project basis welcome.
