@@ -6,7 +6,7 @@ Checkout my [portfolio](https://webdevshayan.vercel.app), [blog](https://webdevs
 
 ### Products
 
-- **[Dental Clinic Template](https://github.com/webdevshayan/dental-clinic-template)** — US family & general dental clinic booking + practice admin. Atomic double-booking prevention, locked admin dashboard, demo mode with hourly reset, 5-layer SEO/AEO/GEO/AIO/SXO
+- **[Dental Clinic Template](https://github.com/webdevshayan/dental-clinic-template)** — US family & general dental clinic booking + practice admin. Atomic double-booking prevention, locked admin dashboard, demo mode with hourly reset, SMS no-show guard with signed confirm/cancel links, 5-layer SEO/AEO/GEO/AIO/SXO
 - **[MedSpa Template](https://github.com/webdevshayan/medspa-template)** — same engine, US MedSpa edition — Laravel Rust + Inertia React
 - **[SpecLedger](https://github.com/webdevshayan/specledger)** — enterprise requirements, change orders, immutable revision audit & QA release sign-off — Next.js 16, zero-any TS
 - **[WebDo Solutions](https://github.com/webdevshayan/webdosolutions)** — AI-course platform: student portals, certificates, enrollments, admin — full SEO/AEO build
