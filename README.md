@@ -14,7 +14,7 @@ Checkout my [portfolio](https://webdevshayan.vercel.app), [blog](https://webdevs
 - **[z-multi](https://github.com/webdevshayan/z-multi)** — multi-account chat.z.ai workspace: tabs, sidebar and grid views with per-session isolation
 - **[aeograde](https://aeograde.vercel.app)** — free AI-search visibility grader: llms.txt, JSON-LD, AI-crawler robots rules → one score with fix hints
 - **[ringback](https://ringback-shayan.vercel.app)** — missed-call text-back for local businesses: every missed call texts itself back. Twilio-native, hours-aware
-- **[flowlock](https://flowlock-shayan.vercel.app)** — n8n-style workflow automation you can read but never silently change: append-only revisions, audited runs — Turso + Vercel
+- **[flowlock](https://flowlock-shayan.vercel.app)** — n8n-style workflow automation you can read but never silently change: sign in, build automations in the browser (webhook / manual / schedule triggers), 24/7 scheduler, append-only revisions, audited runs — Turso + Vercel
 
 ### Client Work
 
