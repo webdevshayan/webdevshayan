@@ -1,31 +1,30 @@
 Building websites for businesses that need one — and full-stack apps for those that already have one. Ships with an autonomous agent team.
 
-Checkout my [portfolio](https://webdevshayan.vercel.app), [blog](https://webdevshayan.vercel.app/blog), [LinkedIn](https://www.linkedin.com/in/shayanalibuilds), or [email](mailto:webdevshayan@gmail.com) I guess
+[Portfolio](https://webdevshayan.vercel.app) · [Blog](https://webdevshayan.vercel.app/blog) · [LinkedIn](https://www.linkedin.com/in/shayanalibuilds) · webdevshayan@gmail.com
 
-## Current Projects
+## Projects
 
 ### Products
 
-- **[Dental Clinic Template](https://github.com/webdevshayan/dental-clinic-template)** — US family & general dental clinic booking + practice admin. Atomic double-booking prevention, locked admin dashboard, demo mode with hourly reset, SMS no-show guard with signed confirm/cancel links, 5-layer SEO/AEO/GEO/AIO/SXO
-- **[MedSpa Template](https://github.com/webdevshayan/medspa-template)** — same engine, US MedSpa edition — Laravel Rust + Inertia React
-- **[SpecLedger](https://github.com/webdevshayan/specledger)** — enterprise requirements, change orders, immutable revision audit & QA release sign-off — Next.js 16, zero-any TS
-- **[WebDo Solutions](https://github.com/webdevshayan/webdosolutions)** — AI-course platform: student portals, certificates, enrollments, admin — full SEO/AEO build
-- **[gork](https://github.com/webdevshayan/gork)** — free, open-source personal AI OS for Android: your keys, your data, your 24/7 daemon on your own hardware
-- **[z-multi](https://github.com/webdevshayan/z-multi)** — multi-account chat.z.ai workspace: tabs, sidebar and grid views with per-session isolation
-- **[aeograde](https://aeograde.vercel.app)** — free AI-search visibility grader: llms.txt, JSON-LD, AI-crawler robots rules → one score with fix hints
-- **[ringback](https://ringback-shayan.vercel.app)** — missed-call text-back for local businesses: every missed call texts itself back. Twilio-native, hours-aware
-- **[flowlock](https://flowlock-shayan.vercel.app)** — n8n-style workflow automation you can read but never silently change: sign in, build automations in the browser (webhook / manual / schedule triggers), 24/7 scheduler, append-only revisions, audited runs — Turso + Vercel
+- **[Dental Clinic Template](https://github.com/webdevshayan/dental-clinic-template)** — US family & general dental clinic booking + practice admin — Laravel Rust (Inertia + React, TypeScript, Tailwind)
+- **MedSpa Template** *(private)* — same engine, US MedSpa edition — Laravel Rust (Inertia + React, TypeScript, Tailwind)
+- **[Flowlock](https://flowlock-shayan.vercel.app)** — immutable n8n-style workflow automation you can read but never silently change — TypeScript, Turso, Vercel
+- **[Ringback](https://ringback-shayan.vercel.app)** — missed-call text-back for local businesses: every missed call texts itself back — TypeScript, Twilio
+- **[Aeograde](https://aeograde.vercel.app)** — free AI-search visibility grader: one score for how readable your site is to ChatGPT and Perplexity — TypeScript
+- **[WebDo Solutions](https://github.com/webdevshayan/webdosolutions)** — AI-course platform: student portals, certificates, enrollments, admin — HTML, Rust, JavaScript
+- **[Gork](https://github.com/webdevshayan/gork)** — free, open-source personal AI OS for Android: your keys, your data, your 24/7 daemon — Flutter (Dart), Python
+- **Z-multi** *(private)* — multi-account chat.z.ai workspace: tabs, sidebar, grid views, per-session isolation — TypeScript
 
 ### Client Work
 
-- **[Zen Fresh Cleaners](https://zenfreshcleanerske.vercel.app)** — cleaning-company marketing site: JSON-LD/FAQ schema, llms.txt, OG pipeline, auto-deploy
-- **[Crystal Africa](https://github.com/webdevshayan/crystal-africa)** — corporate website redesign, Stitch designs to production build
-- **SparkleClean demo** *(private)* — rebrandable cleaning-business website template I outbound to businesses on Instagram
+- **[Zen Fresh Cleaners](https://zenfreshcleanerske.vercel.app)** — cleaning-business marketing site: JSON-LD/FAQ schema, llms.txt, OG pipeline — HTML, CSS
+- **[Crystal Africa](https://github.com/webdevshayan/crystal-africa)** — corporate website redesign: Stitch designs to production build — HTML, JavaScript, CSS
+- **SparkleClean Template** *(private)* — rebrandable cleaning-business website template, private sales demo — HTML, CSS
 
 ### Everything Else
 
-- **[Brick](https://github.com/webdevshayan/brick)** — remote lock/erase/locate for Android (Pakistan MVP)
-- **[Portfolio](https://webdevshayan.vercel.app)** — Laravel Rust portfolio engine: Axum/Tokio, minijinja views, one binary owns every request, CI-to-Vercel on every push
+- **Brick** *(private)* — remote lock/erase/locate for Android (Pakistan MVP) — TypeScript, Kotlin
+- **[Portfolio](https://webdevshayan.vercel.app)** — portfolio engine: one binary owns every request, CI-to-Vercel on every push — Rust (Axum, Tokio)
 
 ## Stack
 
@@ -33,4 +32,4 @@ Rust · Laravel/PHP · TypeScript · Python · Go · Flutter/Dart — PostgreSQL
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/shayanalibuilds) · [portfolio](https://webdevshayan.vercel.app) · **webdevshayan@gmail.com** — remote / UTC+5, shipping daily. Open to senior full-stack roles, project basis welcome.
+[LinkedIn](https://www.linkedin.com/in/shayanalibuilds) · [Portfolio](https://webdevshayan.vercel.app) · **webdevshayan@gmail.com** — remote / UTC+5, shipping daily. Open to senior full-stack roles, project basis welcome.
