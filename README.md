@@ -13,6 +13,7 @@ Building websites for businesses that need one — and full-stack apps for those
 - **[Aeograde](https://aeograde.vercel.app)** — free AI-search visibility grader: one score for how readable your site is to ChatGPT and Perplexity — TypeScript
 - **[WebDo Solutions](https://github.com/webdevshayan/webdosolutions)** — AI-course platform: student portals, certificates, enrollments, admin — HTML, Rust, JavaScript
 - **[Gork](https://github.com/webdevshayan/gork)** — free, open-source personal AI OS for Android: your keys, your data, your 24/7 daemon — Flutter (Dart), Python
+- **[Gork-cloud](https://github.com/webdevshayan/gork-cloud)** — the hosted edition of gork: same glass app, 24/7 mind on Vercel, nothing to keep awake — Flutter (Dart), TypeScript, Vercel
 - **Z-multi** *(private)* — multi-account chat.z.ai workspace: tabs, sidebar, grid views, per-session isolation — TypeScript
 
 ### Client Work
