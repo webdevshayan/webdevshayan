@@ -6,6 +6,12 @@ Building websites for businesses that need one — and full-stack apps for those
 
 ### Products
 
+- **[StatusDawg](https://statusdawg.vercel.app)** — free status pages: scheduled checks, incidents that open and resolve themselves, LLM summaries that can't invent facts, Next.js, Turso
+- **[Formless](https://formless-xi.vercel.app)** — one script tag turns any static page into a contact form, submissions land in Telegram behind a spam filter, Next.js, Turso
+- **[InboxZeroer](https://inboxzeroer.vercel.app)** — self-hosted email triage over IMAP: metadata-only sync, LLM labels, drafts you approve, daily digest, Next.js, Turso
+- **[ScreenTraveler](https://screentraveler.vercel.app)** — watch a URL + CSS selector for a condition like price-below:49.99, real browser when a page needs one, Next.js, Turso
+- **[WaitListr Pro](https://waitlistr-pro.vercel.app)** — launch waitlists that count verified emails only, replayed captchas fail closed, Next.js, Turso
+- **[MetaGuard](https://metaguard-alpha.vercel.app)** — one API call returns a bot/human verdict plus a receipt you can verify offline, Next.js, Turso
 - **[Dental Clinic Template](https://github.com/webdevshayan/dental-clinic-template)** — US family & general dental clinic booking + practice admin, Laravel Rust (Inertia + React, TypeScript, Tailwind)
 - **MedSpa Template** *(private)*, same engine, US MedSpa edition, Laravel Rust (Inertia + React, TypeScript, Tailwind)
 - **[Flowlock](https://flowlock-shayan.vercel.app)**, immutable n8n-style workflow automation you can read but never silently change, TypeScript, Turso, Vercel
